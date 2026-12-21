@@ -333,6 +333,8 @@ shopify-store-lead-extractor/
 │   └── output_schema.json
 ├── src/
 │   └── main.py
+├── docs/
+│   └── assets/banner.svg
 ├── Dockerfile
 ├── requirements.txt
 └── README.md
@@ -391,3 +393,9 @@ If this Actor is useful to you:
 ---
 
 **Made with ❤️ by Opility**
+
+---
+
+## License
+
+No open-source license is asserted in this README; see the repository for any license file. The Actor is offered via the Apify Store under its published terms.
