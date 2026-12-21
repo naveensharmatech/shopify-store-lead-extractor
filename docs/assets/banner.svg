@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Naveen Sharma — AI automation &amp; SaaS implementation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1512"/><stop offset="0.55" stop-color="#172321"/><stop offset="1" stop-color="#10231a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#a7d94f" stop-opacity="0.28"/><stop offset="1" stop-color="#a7d94f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+  <g fill="none" stroke="#a7d94f" stroke-opacity="0.35">
+    <ellipse cx="1050" cy="160" rx="190" ry="62"/>
+    <ellipse cx="1050" cy="160" rx="190" ry="62" transform="rotate(60 1050 160)"/>
+    <ellipse cx="1050" cy="160" rx="190" ry="62" transform="rotate(120 1050 160)"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 1050 160" to="360 1050 160" dur="90s" repeatCount="indefinite"/>
+  </g>
+  <circle cx="1050" cy="160" r="34" fill="#a7d94f">
+    <animate attributeName="r" values="32;36;32" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1050" cy="160" r="13" fill="#172321"/>
+  <circle cx="1240" cy="160" r="7" fill="#e8f5d0">
+    <animate attributeName="opacity" values="1;0.35;1" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="72" y="74" width="54" height="5" rx="2.5" fill="#a7d94f"/>
+  <text x="72" y="148" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#f4f8ef">Shopify Store Lead Extractor</text>
+  <text x="72" y="196" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="27" fill="#cfe3bd">Python Apify Actor — emails, catalog &amp; app signals</text>
+  <text x="72" y="244" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" letter-spacing="2" fill="#8fae7c">NAVEENSHARMA.NET · OPILITY</text>
+</svg>

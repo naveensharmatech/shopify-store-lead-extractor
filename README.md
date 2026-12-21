@@ -1,4 +1,8 @@
-# ⚡ Shopify Store Lead Extractor
+<p align="center"><img src="docs/assets/banner.svg" alt="Shopify Store Lead Extractor" width="100%"></p>
+
+<h1 align="center">Shopify Store Lead Extractor</h1>
+
+> Live on Apify as [opility/shopify-store-lead-extractor](https://apify.com/opility/shopify-store-lead-extractor-emails-catalog-size-apps).
 
 [🛍️ Shopify Leads, Public Emails, Social Profiles, Catalog Signals & App Detection](#section-1) · [🎯 The Challenge](#section-2) · [✨ The Solution](#section-3) · [🏆 Key Features](#section-4)
 
