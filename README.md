@@ -1,4 +1,8 @@
-# ⚡ Shopify Store Lead Extractor
+<p align="center"><img src="docs/assets/banner.svg" alt="Shopify Store Lead Extractor" width="100%"></p>
+
+<h1 align="center">Shopify Store Lead Extractor</h1>
+
+> Live on Apify as [opility/shopify-store-lead-extractor](https://apify.com/opility/shopify-store-lead-extractor-emails-catalog-size-apps).
 
 [🛍️ Shopify Leads, Public Emails, Social Profiles, Catalog Signals & App Detection](#section-1) · [🎯 The Challenge](#section-2) · [✨ The Solution](#section-3) · [🏆 Key Features](#section-4)
 
@@ -329,6 +333,8 @@ shopify-store-lead-extractor/
 │   └── output_schema.json
 ├── src/
 │   └── main.py
+├── docs/
+│   └── assets/banner.svg
 ├── Dockerfile
 ├── requirements.txt
 └── README.md
@@ -387,3 +393,9 @@ If this Actor is useful to you:
 ---
 
 **Made with ❤️ by Opility**
+
+---
+
+## License
+
+No open-source license is asserted in this README; see the repository for any license file. The Actor is offered via the Apify Store under its published terms.
