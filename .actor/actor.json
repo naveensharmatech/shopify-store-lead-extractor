@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "shopify-store-lead-extractor",
-  "title": "⚡ Shopify Store Lead Extractor ✅ Emails, Catalog Size & Apps",
-  "description": "$2.00/1k Leads — Extract verified Shopify Store Leads with contact emails, Instagram/TikTok socials, catalog sizes, and detected apps (Klaviyo, Yotpo, Gorgias, Recharge). Ideal for e-commerce agencies & 3PLs!",
+  "title": "Shopify Store Discovery and Public Storefront Signals",
+  "description": "Search for ecommerce store candidates, inspect publicly accessible storefront pages, and collect email-like strings, social links, catalog endpoint signals, and recognizable app fingerprints. Results are research signals and are not independently verified.",
   "version": "1.0.0",
   "dockerfile": "./Dockerfile",
   "input": "./input_schema.json",
