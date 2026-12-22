@@ -5,6 +5,5 @@
   "description": "Search for ecommerce store candidates, inspect publicly accessible storefront pages, and collect email-like strings, social links, catalog endpoint signals, and recognizable app fingerprints. Results are research signals and are not independently verified.",
   "version": "1.0.0",
   "dockerfile": "./Dockerfile",
-  "input": "./input_schema.json",
-  "output": "./output_schema.json"
+  "input": "./input_schema.json"
 }
