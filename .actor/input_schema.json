@@ -18,7 +18,7 @@
     "maxResults": {
       "title": "Maximum Stores to Extract",
       "type": "integer",
-      "description": "Maximum number of Shopify stores to extract.",
+      "description": "Maximum number of candidate store records to write; search results are not independently verified as Shopify stores.",
       "minimum": 1,
       "maximum": 50000,
       "default": 100
@@ -26,13 +26,13 @@
     "detectTechStack": {
       "title": "Detect Installed Apps (Klaviyo, Yotpo, Gorgias)",
       "type": "boolean",
-      "description": "Detect installed marketing, review, and support apps.",
+      "description": "Search the fetched storefront HTML for configured app fingerprints; results may include false positives and missed apps.",
       "default": true
     },
     "proxyConfiguration": {
       "title": "Proxy Configuration",
       "type": "object",
-      "description": "Apify Proxy options to bypass anti-scraping blocks.",
+      "description": "Apify Proxy configuration for requests; proxy use does not guarantee access or prevent blocking.",
       "editor": "proxy",
       "default": {
         "useApifyProxy": true
