@@ -62,13 +62,13 @@ Apify Dataset Output
 
 ### What the Actor Does
 
-- Shopify Discovery** — Finds Shopify stores using configurable search inputs
-- Catalog Analysis** — Checks Shopify product endpoints where publicly accessible
-- App Fingerprinting** — Detects recognizable frontend signals for supported ecommerce tools
-- Contact Extraction** — Extracts publicly visible business email addresses
-- Social Extraction** — Finds supported social profile links
-- Deduplication** — Filters duplicate store domains
-- Structured Output** — Saves results to the Apify Dataset
+- **Shopify Discovery** — Finds Shopify stores using configurable search inputs
+- **Catalog Analysis** — Checks Shopify product endpoints where publicly accessible
+- **App Fingerprinting** — Detects recognizable frontend signals for supported ecommerce tools
+- **Contact Extraction** — Extracts publicly visible business email addresses
+- **Social Extraction** — Finds supported social profile links
+- **Deduplication** — Filters duplicate store domains
+- **Structured Output** — Saves results to the Apify Dataset
 
 ---
 
