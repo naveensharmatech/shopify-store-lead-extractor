@@ -1,28 +1,27 @@
-# ⚡ Shopify Store Lead Extractor
+# Shopify Store Lead Extractor
 
 [![Apify Actor](https://img.shields.io/badge/Apify-Actor-orange?style=for-the-badge&logo=apify)](https://apify.com/opility/shopify-store-lead-extractor-emails-catalog-size-apps)
-[![Status](https://img.shields.io/badge/Status-Live%20%26%20Deployed-brightgreen?style=for-the-badge)](https://apify.com/opility/shopify-store-lead-extractor-emails-catalog-size-apps)
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python)](https://python.org/)
 [![MCP](https://img.shields.io/badge/MCP-AI%20Agent%20Enabled-0A66C2?style=for-the-badge)](https://apify.com/opility/shopify-store-lead-extractor-emails-catalog-size-apps/api/mcp)
 
-## 🛍️ Shopify Leads, Public Emails, Social Profiles, Catalog Signals & App Detection
+## Shopify Leads, Public Emails, Social Profiles, Catalog Signals & App Detection
 
 A Python-based Apify Actor for discovering Shopify stores and extracting useful publicly available ecommerce intelligence.
 
 The Actor can collect:
 
-- 📧 Public business email addresses
-- 📱 Social profile links
-- 📦 Shopify catalog-size signals
-- 🧩 Detected ecommerce apps
-- 🌐 Store/domain information
-- 📊 Structured Apify Dataset output
+- Public business email addresses
+- Social profile links
+- Shopify catalog-size signals
+- Detected ecommerce apps
+- Store/domain information
+- Structured Apify Dataset output
 
 Built for ecommerce agencies, Shopify consultants, B2B lead-generation teams, app vendors, and market-research workflows.
 
 ---
 
-## 🎯 The Challenge
+## The Challenge
 
 Finding Shopify stores that match a specific niche or technology profile can require significant manual research.
 
@@ -39,7 +38,7 @@ Typical tasks include:
 
 ---
 
-## ✨ The Solution
+## The Solution
 
 ### Automated Shopify Store Intelligence Workflow
 
@@ -63,33 +62,33 @@ Apify Dataset Output
 
 ### What the Actor Does
 
-- 🛍️ **Shopify Discovery** — Finds Shopify stores using configurable search inputs
-- 📦 **Catalog Analysis** — Checks Shopify product endpoints where publicly accessible
-- 🧩 **App Fingerprinting** — Detects recognizable frontend signals for supported ecommerce tools
-- 📧 **Contact Extraction** — Extracts publicly visible business email addresses
-- 📱 **Social Extraction** — Finds supported social profile links
-- 🧹 **Deduplication** — Filters duplicate store domains
-- 📊 **Structured Output** — Saves results to the Apify Dataset
+- Shopify Discovery** — Finds Shopify stores using configurable search inputs
+- Catalog Analysis** — Checks Shopify product endpoints where publicly accessible
+- App Fingerprinting** — Detects recognizable frontend signals for supported ecommerce tools
+- Contact Extraction** — Extracts publicly visible business email addresses
+- Social Extraction** — Finds supported social profile links
+- Deduplication** — Filters duplicate store domains
+- Structured Output** — Saves results to the Apify Dataset
 
 ---
 
-## 🏆 Key Features
+## Key Features
 
-| Feature | Status | Purpose |
-|---|---|---|
-| 🛍️ Shopify Store Detection | ✅ Active | Identify Shopify storefronts |
-| 🔎 Search-Based Discovery | ✅ Active | Find stores by niche or keyword |
-| 📦 Catalog Size Signals | ✅ Active | Inspect publicly available product endpoints |
-| 📧 Public Email Extraction | ✅ Active | Collect publicly exposed business emails |
-| 📱 Social Profile Extraction | ✅ Active | Find supported social links |
-| 🧩 Ecommerce App Detection | ✅ Active | Detect supported frontend app signals |
-| 🧹 Duplicate Filtering | ✅ Active | Reduce duplicate domains |
-| 📊 Apify Dataset Output | ✅ Active | Export structured results |
-| 🤖 MCP / API Access | ✅ Available | Integrate Actor runs into automation workflows |
+| Feature | Purpose |
+|---|---|
+| 🛍️ Shopify Store Detection | Identify Shopify storefronts |
+| 🔎 Search-Based Discovery | Find stores by niche or keyword |
+| 📦 Catalog Size Signals | Inspect publicly available product endpoints |
+| 📧 Public Email Extraction | Collect publicly exposed business emails |
+| 📱 Social Profile Extraction | Find supported social links |
+| 🧩 Ecommerce App Detection | Detect supported frontend app signals |
+| 🧹 Duplicate Filtering | Reduce duplicate domains |
+| 📊 Apify Dataset Output | Export structured results |
+| 🤖 MCP / API Access | Integrate Actor runs into automation workflows |
 
 ---
 
-## 🧩 Supported App Detection
+## Supported App Detection
 
 The Actor currently includes detection patterns for tools such as:
 
@@ -108,7 +107,7 @@ The Actor currently includes detection patterns for tools such as:
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ![Python](https://img.shields.io/badge/Python_3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Apify](https://img.shields.io/badge/Apify_SDK-FF6B35?style=for-the-badge)
@@ -127,7 +126,7 @@ The Actor currently includes detection patterns for tools such as:
 
 ---
 
-## 📥 Input Example
+## Input Example
 
 Example input:
 
@@ -161,7 +160,7 @@ jewelry
 
 ---
 
-## 📤 Structured Output Example
+## Structured Output Example
 
 The following is synthetic sample data:
 
@@ -195,7 +194,7 @@ The following is synthetic sample data:
 
 ---
 
-## 📊 Output
+## Output
 
 Results are written to an Apify Dataset and can be exported as:
 
@@ -215,9 +214,9 @@ The Dataset can then be used in:
 
 ---
 
-## 🧪 Deployment & Testing
+## Running the Actor
 
-The Actor is deployed publicly on Apify and has been tested through successful Actor runs.
+Run the Actor from its [Apify Store page](https://apify.com/opility/shopify-store-lead-extractor-emails-catalog-size-apps), or deploy it from this repository using the Apify CLI (see [Setup](docs/SETUP.md)).
 
 Actual runtime and result count depend on:
 
@@ -232,7 +231,7 @@ No fixed accuracy percentage or runtime is guaranteed.
 
 ---
 
-## ⚠️ Limitations
+## Limitations
 
 Some Shopify stores may:
 
@@ -266,7 +265,7 @@ A store may use an application without exposing a detectable frontend identifier
 
 ---
 
-## 🔐 Responsible Use
+## Responsible Use
 
 Use this Actor only for lawful purposes and in accordance with:
 
@@ -279,7 +278,7 @@ The Actor is intended for research and extraction of publicly accessible busines
 
 ---
 
-## 🚀 Live Apify Actor
+## Apify Actor
 
 Run the Actor here:
 
@@ -287,14 +286,13 @@ Run the Actor here:
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 shopify-store-lead-extractor/
 ├── .actor/
 │   ├── actor.json
-│   ├── input_schema.json
-│   └── output_schema.json
+│   └── input_schema.json
 ├── src/
 │   └── main.py
 ├── docs/            # ARCHITECTURE, SETUP, APP-DETECTION, API-REFERENCE, PERFORMANCE
@@ -307,11 +305,11 @@ shopify-store-lead-extractor/
 
 ### Documentation
 
-[Architecture](docs/ARCHITECTURE.md) · [Setup](docs/SETUP.md) · [App Detection](docs/APP-DETECTION.md) · [API Reference](docs/API-REFERENCE.md) · [Performance](docs/PERFORMANCE.md) · [Examples](examples/use-cases.md)
+[Architecture](docs/ARCHITECTURE.md) · [Setup](docs/SETUP.md) · [App Detection](docs/APP-DETECTION.md) · [API Reference](docs/API-REFERENCE.md) · [Examples](examples/use-cases.md)
 
 ---
 
-## 💡 Example Use Cases
+## Example Use Cases
 
 ### Ecommerce Agencies
 
@@ -339,11 +337,11 @@ Create structured prospect datasets for downstream qualification workflows.
 
 ---
 
-## 🏢 Developed & Maintained By
+## Developed & Maintained By
 
-**Built by Opility** — created by Naveen Sharma, Python Developer & Data Extraction Specialist (Python, Apify, web-scraping architecture)
+**Built by [Opility](https://opility.com)** — created by Naveen Sharma, AI Automation & Integration Engineer
 
-AI Automation • Workflow Automation • Web Data Extraction • No-Code/Low-Code Solutions
+AI Automation • Workflow Automation • SaaS Implementation • Web Data Extraction
 
 🌐 **Website:** https://opility.com  
 🛍️ **Apify Store:** https://apify.com/opility  
@@ -351,13 +349,13 @@ AI Automation • Workflow Automation • Web Data Extraction • No-Code/Low-Co
 
 ---
 
-## ⭐ Support the Project
+## Support the Project
 
 If this Actor is useful to you:
 
-- ⭐ Star the GitHub repository
-- ⭐ Leave a review on the Apify Store
-- 🔗 Share the Actor with others working on ecommerce research
+- Star the GitHub repository
+- Leave a review on the Apify Store
+- Share the Actor with others working on ecommerce research
 
 ---
 
